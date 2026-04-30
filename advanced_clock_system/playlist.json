@@ -1,0 +1,39 @@
+[
+    {
+        "title": "Melod\u00eda #1",
+        "data": [
+            [
+                392,
+                400
+            ],
+            [
+                440,
+                400
+            ],
+            [
+                349,
+                400
+            ],
+            [
+                261,
+                800
+            ]
+        ],
+        "is_file": false
+    },
+    {
+        "title": "Trueno, Neo Pistea - GRILLZ (Official Lyric Video)",
+        "data": "C:/Users/jairo/Downloads/Trueno, Neo Pistea - GRILLZ (Official Lyric Video).mp3",
+        "is_file": true
+    },
+    {
+        "title": "Trueno, Neo Pistea - GRILLZ (Official Lyric Video)",
+        "data": "C:/Users/jairo/Downloads/Trueno, Neo Pistea - GRILLZ (Official Lyric Video).mp3",
+        "is_file": true
+    },
+    {
+        "title": "Trueno - DELIVERY FREESTYLE (Official Lyric Video)",
+        "data": "C:/Users/jairo/Downloads/Trueno - DELIVERY FREESTYLE (Official Lyric Video).mp3",
+        "is_file": true
+    }
+]

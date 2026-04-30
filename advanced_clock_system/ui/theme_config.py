@@ -1,0 +1,16 @@
+# ui/theme_config.py
+class RMStyle:
+    BG_WINDOW = "#000000"
+    CASE_TITANIUM = "#333333"
+    CASE_OUTER = "#444444"
+    CASE_INNER = "#222222"
+    SCREW_GRAY = "#555555"
+    FACE_BLACK = "#080808"
+    LIME_GREEN = "#AAFF00"
+    GEAR_GRAY = "#1f1f1f"
+    TECH_LINE = "#1a1a1a"
+    TECH_CIRCLE = "#151515"
+    SUB_BG = "#0d0d0d"
+    WHITE = "#FFFFFF"
+    GRAY_33 = "#333333"
+    GRAY_44 = "#444444"
